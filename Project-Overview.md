@@ -16,7 +16,7 @@ Raspberry Pi 3 B+
 Hardware will be sourced by the development team.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+[Eclipse Mosquitto](https://mosquitto.org/)
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
@@ -34,7 +34,7 @@ ApplicationX code will be hosted in in a repository at [TBD]
 We request X additional repositories for application Y and Z.
 
 # Team project members:
-TBD: list members. List high level role in the project for each member
+Joshua Roberson - Developer
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
