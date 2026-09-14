@@ -1,14 +1,19 @@
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+This project streams live sensor data from a Remote Device Controller to a Command Station for visualization using MQTT.
+
+The Remote Device Controller (RDC) will be implemented with a Raspberry Pi running embedded Linux.  Data is read from a sensor over I2C. The RDC acts as an MQTT client, publishing each reading to a broker. Remotely, a Command Station runs a separate broker which bridges to the RDC broker.  Readings are forwarded through the brokers to a data visualization frontend.
+
+The key design choice is to make the system modular so that any number and type of sensors, RDCs, Command Stations, and Data Frontends could be implemented in the future without other parts of the system needing to change.
+<img width="492" height="685" alt="image" src="https://github.com/user-attachments/assets/4f3c49a1-af46-4fad-b888-9124831c023a" />
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+Yocto
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/
-Supported-Hardware-Platforms).
+Raspberry Pi 3 B+
+[Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+Hardware will be sourced by the development team.
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
