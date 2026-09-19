@@ -4,7 +4,7 @@ This project streams live sensor data from a Remote Device Controller to a Comma
 The Remote Device Controller (RDC) will be implemented with a Raspberry Pi running embedded Linux.  Data is read from a sensor over I2C. The RDC acts as an MQTT client, publishing each reading to a broker. Remotely, a Command Station runs a separate broker which bridges to the RDC broker.  Readings are forwarded through the brokers to a data visualization frontend.
 
 The key design choice is to make the system modular so that any number and type of sensors, RDCs, Command Stations, and Data Frontends could be implemented in the future without other parts of the system needing to change.
-<img width="492" height="685" alt="image" src="https://github.com/user-attachments/assets/4f3c49a1-af46-4fad-b888-9124831c023a" />
+<img width="417" height="570" alt="image" src="https://github.com/user-attachments/assets/85edd89e-2a28-4737-afa1-cbedbcd70e22" />
 
 # Target Build System
 Yocto
