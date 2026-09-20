@@ -21,7 +21,7 @@ Hardware will be sourced by the development team.
 [Eclipse Mosquitto](https://mosquitto.org/) - MQTT Broker and Client implementation 
 
 # Previously Discussed Content
-Previous assignment content will not be used as a basis for this project.
+This project will leverage Yocto repository starter code hosted at [yocto-assignments-base](https://github.com/cu-ecen-5013/yocto-assignments-base.git) per [Build basic YOCTO image for RaspberryPi](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi)
 
 # New Content
 ### Discussed in class:
@@ -34,7 +34,7 @@ Previous assignment content will not be used as a basis for this project.
 * [WiFi and ssh Configuration on RaspberryPi with Yocto Image](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/WiFi-and-ssh-Configuration-on-RaspberryPi-with-Yocto-Image)
 
 # Shared Material
-This project will leverage Yocto repository starter code hosted at [yocto-assignments-base](https://github.com/cu-ecen-5013/yocto-assignments-base.git) per [Build basic YOCTO image for RaspberryPi](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi)
+This project will not leverage code from other coursework or using components from projects completed in previous semesters.
 
 # Source Code Organization
 * Yocto Repository will be hosted in this [repository](https://github.com/zokiobsi/aeld-final-project)
