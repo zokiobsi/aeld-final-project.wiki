@@ -3,39 +3,45 @@ This project streams live sensor data from a Remote Device Controller to a Comma
 
 The Remote Device Controller (RDC) will be implemented with a Raspberry Pi running embedded Linux.  Data is read from a sensor over I2C. The RDC acts as an MQTT client, publishing each reading to a broker. Remotely, a Command Station runs a separate broker which bridges to the RDC broker.  Readings are forwarded through the brokers to a data visualization frontend.
 
-The key design choice is to make the system modular so that any number and type of sensors, RDCs, Command Stations, and Data Frontends could be implemented in the future without other parts of the system needing to change.
+The key design parameter is to make the system modular so that any number and type of sensors, RDCs, Command Stations, and Data Frontends could be implemented in the future without significant changes to other parts of the system.
 <img width="417" height="570" alt="image" src="https://github.com/user-attachments/assets/85edd89e-2a28-4737-afa1-cbedbcd70e22" />
 
 # Target Build System
 Yocto
 
 # Hardware Platform
-Raspberry Pi 3 B+
-[Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+* Remote Device Controller - Raspberry Pi 3 B+ ([Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).)
+* Command Station - Personal Computer running Ubuntu 24.04
+* Remote Sensor - HiLetgo SHT31-D Temperature and Humidity Sensor 
 
 Hardware will be sourced by the development team.
 
 # Open Source Projects Used
-[Eclipse Mosquitto](https://mosquitto.org/)
+[Eclipse Mosquitto](https://mosquitto.org/) - MQTT Broker and Client implementation 
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+Previous assignment content will not be used as a basis for this project.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+Discussed in class:
+* Userspace application development 
+Not Yet Discussed:
+* Agile Scrum methodology
+* [Enabling I2C on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-I2C-on-Raspberry-Pi-Yocto)
+* [MQTT Using Mosquitto on Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/MQTT-Using-Mosquitto-on-Yocto)
+* [Build basic YOCTO image for RaspberryPi](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi)
+* [WiFi and ssh Configuration on RaspberryPi with Yocto Image](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/WiFi-and-ssh-Configuration-on-RaspberryPi-with-Yocto-Image)
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+No portion of the project will be leveraged from other coursework or using components from previous semesters.
 
 # Source Code Organization
-TBD: Modify the content below:
-Buildroot or Yocto Repository will be hosted at [TBD]
-ApplicationX code will be hosted in in a repository at [TBD]
-We request X additional repositories for application Y and Z.
+Yocto Repository will be hosted in this [repository](https://github.com/zokiobsi/aeld-final-project)
+Application code will be hosted in this [repository](https://github.com/zokiobsi/aeld-final-project-app)
 
 # Team project members:
 Joshua Roberson - Developer
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Modular telemetry stack with MQTT](https://github.com/users/zokiobsi/projects/1)
 
