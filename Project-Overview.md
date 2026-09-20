@@ -24,9 +24,9 @@ Hardware will be sourced by the development team.
 Previous assignment content will not be used as a basis for this project.
 
 # New Content
-Discussed in class:
+### Discussed in class:
 * Userspace application development 
-Not Yet Discussed:
+### Not Yet Discussed:
 * Agile Scrum methodology
 * [Enabling I2C on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-I2C-on-Raspberry-Pi-Yocto)
 * [MQTT Using Mosquitto on Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/MQTT-Using-Mosquitto-on-Yocto)
@@ -34,11 +34,11 @@ Not Yet Discussed:
 * [WiFi and ssh Configuration on RaspberryPi with Yocto Image](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/WiFi-and-ssh-Configuration-on-RaspberryPi-with-Yocto-Image)
 
 # Shared Material
-No portion of the project will be leveraged from other coursework or using components from previous semesters.
+This project will leverage Yocto repository starter code hosted at [yocto-assignments-base](https://github.com/cu-ecen-5013/yocto-assignments-base.git) per [Build basic YOCTO image for RaspberryPi](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi)
 
 # Source Code Organization
-Yocto Repository will be hosted in this [repository](https://github.com/zokiobsi/aeld-final-project)
-Application code will be hosted in this [repository](https://github.com/zokiobsi/aeld-final-project-app)
+* Yocto Repository will be hosted in this [repository](https://github.com/zokiobsi/aeld-final-project)
+* Application code will be hosted in this [repository](https://github.com/zokiobsi/aeld-final-project-app)
 
 # Team project members:
 Joshua Roberson - Developer
