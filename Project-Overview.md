@@ -5,7 +5,7 @@ The Remote Device Controller (RDC) will be implemented with a Raspberry Pi runni
 
 The key design parameter is to make the system modular so that any number and type of sensors, RDCs, Command Stations, and Data Frontends could be implemented in the future without significant changes to other parts of the system.
 
-<img width="437" height="631" alt="image" src="https://github.com/user-attachments/assets/a773ab8f-cb3c-4b1f-a3e3-89793dad7059" />
+<img width="562" height="768" alt="image" src="https://github.com/user-attachments/assets/7a5096ed-a614-4312-a8f3-b487addd25d5" />
 
 # Target Build System
 Yocto
