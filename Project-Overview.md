@@ -18,7 +18,9 @@ Yocto
 Hardware will be sourced by the development team.
 
 # Open Source Projects Used
-[Eclipse Mosquitto](https://mosquitto.org/) - MQTT Broker and Client implementation 
+[Eclipse Mosquitto](https://mosquitto.org/) - MQTT Broker and Client implementation
+[Foxglove Desktop App](https://app.foxglove.dev) and [Foxglove Python SDK](https://docs.foxglove.dev/docs/sdk?lang=python) - Command Station data visualization and data bridge
+[Python paho-mqtt](https://pypi.org/project/paho-mqtt/) - Command Station data bridge
 
 # Previously Discussed Content
 This project will leverage Yocto repository starter code hosted at [yocto-assignments-base](https://github.com/cu-ecen-5013/yocto-assignments-base.git) per [Build basic YOCTO image for RaspberryPi](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi)
